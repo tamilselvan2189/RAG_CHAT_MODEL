@@ -1,0 +1,34 @@
+# --- Core LangChain stack ---
+langchain
+langchain-core
+langchain-community
+langchain-classic
+langchain-text-splitters
+
+# --- LLM / embedding providers ---
+langchain-openai
+langchain-google-genai
+openai
+google-generativeai
+
+# --- Vector stores ---
+faiss-cpu
+chromadb
+pinecone
+langchain-pinecone
+
+# --- Document loaders ---
+pypdf
+python-docx
+requests
+beautifulsoup4
+
+# --- Tokenization (used by OpenAI embeddings/LLMs) ---
+tiktoken
+
+# --- Front-ends ---
+streamlit
+gradio
+
+# --- Utilities ---
+python-dotenv
