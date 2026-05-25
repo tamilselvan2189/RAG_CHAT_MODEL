@@ -27,7 +27,7 @@ def get_session_message_history(session_id: str):
 def get_session_summary_memory(session_id: str):
     if session_id not in SESSION_SUMMARY_MEMORY:
         SESSION_SUMMARY_MEMORY[session_id] = ConversationSummaryMemory(
-            llm=ChatOpenAI(model="gpt-4o-mini", temperature=0),
+            llm=ChatOpenAI(model="gpt-5.4-mini", temperature=0),
             chat_memory=get_session_message_history(session_id),
             return_messages=True,
         )
